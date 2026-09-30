@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2024.2.2 (64-bit)
+# SW Build 6060944 on Thu Mar 06 19:10:01 MST 2025
+# IP Build 6050500 on Thu Mar  6 23:33:39 MST 2025
+# SharedData Build 6060542 on Thu Mar 06 10:31:07 MST 2025
+# Start of session at: Wed Aug 26 20:13:43 2026
+# Process ID         : 28696
+# Current directory  : O:/ES31_26X/finalproj/E31Final/E31Final.runs/impl_1
+# Command line       : vivado.exe -log wordle_top.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source wordle_top.tcl -notrace
+# Log file           : O:/ES31_26X/finalproj/E31Final/E31Final.runs/impl_1/wordle_top.vdi
+# Journal file       : O:/ES31_26X/finalproj/E31Final/E31Final.runs/impl_1\vivado.jou
+# Running On         : cadlab-08
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26100
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i9-12900
+# CPU Frequency      : 2419 MHz
+# CPU Physical cores : 16
+# CPU Logical cores  : 24
+# Host memory        : 33979 MB
+# Swap memory        : 2147 MB
+# Total Virtual      : 36127 MB
+# Available Virtual  : 20593 MB
+#-----------------------------------------------------------
+source wordle_top.tcl -notrace

@@ -1,0 +1,14 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../E31Final.srcs/sources_1/new/packages.vhd" \
+"../../../../E31Final.srcs/sources_1/new/uarttx.vhd" \
+"../../../../E31Final.srcs/sources_1/new/wordle_logic.vhd" \
+"../../../../E31Final.srcs/sources_1/new/wordle_receiver.vhd" \
+"../../../../E31Final.srcs/sources_1/new/wordle_uart_output.vhd" \
+"../../../../E31Final.srcs/sources_1/new/wordle_top.vhd" \
+"../../../../E31Final.srcs/sim_1/new/tx_tb.vhd" \
+"../../../../E31Final.srcs/sim_1/new/rx_tb.vhd" \
+"../../../../E31Final.srcs/sim_1/new/out_tb.v" \
+
+# Do not sort compile order
+nosort

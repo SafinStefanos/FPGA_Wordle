@@ -1,0 +1,60 @@
+#-----------------------------------------------------------
+# Vivado v2024.2.2 (64-bit)
+# SW Build 6060944 on Thu Mar 06 19:10:01 MST 2025
+# IP Build 6050500 on Thu Mar  6 23:33:39 MST 2025
+# SharedData Build 6060542 on Thu Mar 06 10:31:07 MST 2025
+# Start of session at: Wed Aug 26 19:30:07 2026
+# Process ID         : 18032
+# Current directory  : C:/Users/f00795g/AppData/Roaming/Xilinx/Vivado
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent4892
+# Log file           : C:/Users/f00795g/AppData/Roaming/Xilinx/Vivado/vivado.log
+# Journal file       : C:/Users/f00795g/AppData/Roaming/Xilinx/Vivado\vivado.jou
+# Running On         : cadlab-08
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26100
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i9-12900
+# CPU Frequency      : 2419 MHz
+# CPU Physical cores : 16
+# CPU Logical cores  : 24
+# Host memory        : 33979 MB
+# Swap memory        : 2147 MB
+# Total Virtual      : 36127 MB
+# Available Virtual  : 24181 MB
+#-----------------------------------------------------------
+sstart_gui
+open_project O:/ES31_26X/finalproj/E31Final/E31Final.xpr
+open_run impl_1
+synth_design -rtl -rtl_skip_mlo -name rtl_1
+close_design
+open_run synth_1 -name synth_1
+reset_run synth_1
+launch_runs synth_1 -jobs 12
+wait_on_run synth_1
+launch_runs impl_1 -jobs 12
+wait_on_run impl_1
+launch_runs impl_1 -to_step write_bitstream -jobs 12
+wait_on_run impl_1
+close_design
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 12
+wait_on_run impl_1
+open_run impl_1
+archive_project O:/ES31_26X/E31FinalZip.xpr.zip -temp_dir C:/Users/f00795g/AppData/Roaming/Xilinx/Vivado/.Xil/Vivado-28388-cadlab-08 -force -include_local_ip_cache
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top tb_uart_tx [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode DisplayOnly [current_project]
+launch_simulation
+source tb_uart_tx.tcl
+current_wave_config {Untitled 1}
+add_wave {{/tb_uart_tx/transmitter_under_test/cstate}} 
+current_wave_config {Untitled 1}
+add_wave {{/tb_uart_tx/transmitter_under_test/nstate}} 
+run 10 us
+restart
+run 10 us
+synth_design -rtl -rtl_skip_mlo -name rtl_1
+archive_project O:/ES31_26X/E31Finalthing.xpr.zip -temp_dir C:/Users/f00795g/AppData/Roaming/Xilinx/Vivado/.Xil/Vivado-28388-cadlab-08 -force -include_local_ip_cache
+archive_project C:/Users/f00795g/Downloads/E31Final.xpr.zip -temp_dir C:/Users/f00795g/AppData/Roaming/Xilinx/Vivado/.Xil/Vivado-28388-cadlab-08 -force -include_local_ip_cache
